@@ -1,0 +1,5 @@
+streamlit
+simpy
+sentence-transformers
+faiss-cpu
+numpy
